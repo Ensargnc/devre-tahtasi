@@ -153,7 +153,7 @@ export function App() {
 
       <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div>
-          <div className="flex gap-1 overflow-x-auto rounded-t-lg bg-gece p-2" role="toolbar" aria-label="Alet kutusu">
+          <div className="flex gap-1 overflow-x-auto rounded-t-lg bg-gece p-2 [scrollbar-color:#5b7be8_transparent]" role="toolbar" aria-label="Alet kutusu">
             {kutu.map((t) => (
               <KutuParcasi key={t} tur={t} svg={svg} ekle={ekle} />
             ))}
@@ -332,7 +332,7 @@ function KutuParcasi({ tur, svg, ekle }: { tur: Tur; svg: React.RefObject<SVGSVG
   return (
     <button
       type="button"
-      className="flex min-w-[74px] shrink-0 grow basis-0 cursor-grab touch-pan-x flex-col items-center justify-between gap-1 rounded-md px-1 py-2 text-sm whitespace-nowrap font-medium hover:bg-ozalit"
+      className="flex min-w-[94px] lg:min-w-[74px] shrink-0 grow basis-0 cursor-grab touch-pan-x flex-col items-center justify-between gap-1 rounded-md px-1 py-2 text-[13px] whitespace-nowrap font-medium hover:bg-ozalit"
       onPointerDown={(e) => {
         if (e.pointerType === 'touch') return // dokunmatikte kutu kayar, parça tıklayınca eklenir
         bas.current = [e.clientX, e.clientY]
