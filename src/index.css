@@ -1,0 +1,22 @@
+@import 'tailwindcss' source('../src');
+
+@theme {
+  --font-sans: 'Lexend Variable', system-ui, sans-serif;
+  --color-ozalit: #1b45c4;
+  --color-gece: #102c85;
+  --color-acik: #dbe4ff;
+  --color-elektrik: #ffe14d;
+}
+
+body {
+  background: var(--color-ozalit);
+  color: white;
+  font-family: var(--font-sans);
+  font-size: 17px;
+  font-weight: 350;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-elektrik);
+  outline-offset: 2px;
+}
